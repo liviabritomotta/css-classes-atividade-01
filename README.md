@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Atividade CSS - 01
 
 Clone este repositório na sua máquina.
@@ -38,3 +39,6 @@ Altere o CSS de forma que, quando a janela tiver menos de 480px de largura, **<c
 
 
 
+=======
+# css-classes-atividade-01
+>>>>>>> f8a10c9ba150a8449d4fc46708ed16f591d781b4
