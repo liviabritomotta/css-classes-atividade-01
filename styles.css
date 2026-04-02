@@ -4,3 +4,33 @@
     font-family: Arial, sans-serif;
     padding: 20px;
 }
+.container {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+    background-color: green;
+      color: orange;
+}
+.cabecalho {
+      background-color: rgb(129, 194, 247);
+      text-align: center;
+    }
+
+    .titulo {
+      font-size: 32px;
+      font-weight: bold;
+      color: rgb(245, 7, 253);
+    }
+
+    .subtitulo {
+      color: white;
+    }
+
+    .conteudo {
+      background-color: rgb(240, 27, 98);
+      
+    }
+
+    .conteudo h1 {
+      color: rgb(229, 252, 21);
+    }
+  
